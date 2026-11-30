@@ -1,0 +1,13 @@
+[project]
+name = "dynamic-data-visualization"
+version = "0.1.0"
+description = "AD450 Data Visualization project: Gapminder global development analysis with pandas, Matplotlib, and Seaborn."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "notebook>=7.6.5",
+    "pandas>=3.1.1",
+    "seaborn>=0.13.2",
+]
